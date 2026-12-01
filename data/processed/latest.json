@@ -5,7 +5,7 @@
     "corp_code": "00106641",
     "stock_code": "000270"
   },
-  "updated_at": "2026-11-01T02:41:44+00:00",
+  "updated_at": "2026-12-01T12:25:29+00:00",
   "latest_year": 2025,
   "data_coverage": {
     "requested_start_year": 2015,
@@ -13,7 +13,7 @@
     "last_annual_year": 2025,
     "annual_records": 11,
     "half_year_records": 11,
-    "quarterly_records": 21
+    "quarterly_records": 22
   },
   "years": {
     "2015": {
@@ -2630,10 +2630,64 @@
         "current_ratio": 1.4402829280519411,
         "net_debt": -13866862000000.0,
         "fcf": 1527887000000.0
+      },
+      {
+        "total_assets": 99599498000000.0,
+        "cash": 14918952000000.0,
+        "receivables": 3921737000000.0,
+        "inventory": 15076538000000.0,
+        "ppe": 20480128000000.0,
+        "current_assets": 44104236000000.0,
+        "current_liabilities": 28188787000000.0,
+        "total_liabilities": 37327996000000.0,
+        "equity": 62271502000000.0,
+        "revenue": 31597447000000.0,
+        "gross_profit": 5014287000000.0,
+        "operating_income": 1818286000000.0,
+        "pretax_income": 1822205000000.0,
+        "net_income": 1285538000000.0,
+        "controlling_net_income": 1286809000000.0,
+        "interest_expense": 10055000000.0,
+        "depreciation": null,
+        "amortization": null,
+        "cfo": 7927699000000.0,
+        "cfi": -3071910000000.0,
+        "cff": -3385478000000.0,
+        "capex_ppe": 2828657000000.0,
+        "capex_intangible": 696162000000.0,
+        "interest_debt": 1588521000000.0,
+        "capex": 3524819000000.0,
+        "ebitda": 1818286000000.0,
+        "year": 2026,
+        "period_id": "2026-11014",
+        "period_name": "2026년 3분기보고서",
+        "category": "quarterly",
+        "report_code": "11014",
+        "financial_basis": "CFS",
+        "source_account_count": 242,
+        "gross_margin": 0.15869278932566924,
+        "operating_margin": 0.05754534535654099,
+        "net_margin": 0.04068486925541801,
+        "debt_ratio": 0.5994394675111578,
+        "equity_ratio": 0.6252190347385084,
+        "current_ratio": 1.5646021235323109,
+        "net_debt": -13330431000000.0,
+        "fcf": 4402880000000.0
       }
     ]
   },
   "filings": [
+    {
+      "corp_code": "00106641",
+      "corp_name": "기아",
+      "stock_code": "000270",
+      "corp_cls": "Y",
+      "report_nm": "분기보고서 (2026.09)",
+      "rcept_no": "20261116001529",
+      "flr_nm": "기아",
+      "rcept_dt": "20261116",
+      "rm": ""
+    },
     {
       "corp_code": "00106641",
       "corp_name": "기아",
